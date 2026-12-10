@@ -2,6 +2,8 @@
 
 Version: `v1.0.0` (2026-12-10)
 
+[中文](README.zh-CN.md) | English
+
 This repository reproduces the **303-city daily product** from the archived input
 snapshots. It is a **product-level** reproduction, not a full-chain reconstruction
 from DXY raw data.
