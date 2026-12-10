@@ -116,7 +116,7 @@ def main() -> int:
     # verify rebuilt CSV against the published data repo
     if not REF.exists():
         raise SystemExit(f"reference_dir not found: {REF}; clone the dataset repo next to this one or edit config.json")
-    run("08_verify_outputs.py")
+    run("08_verify_outputs.py", "--reference-dir", str(REF))
     ref_ver = WORK / "verification.csv"
     shutil.copyfile(ref_ver, WORK / "verification_reference.csv")
 
