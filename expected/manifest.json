@@ -1,0 +1,3042 @@
+{
+  "files": 303,
+  "rows_per_file": [
+    1094
+  ],
+  "columns": 53,
+  "total_rows": 331482,
+  "total_nonnull": 17387037,
+  "content_sha256": "95224801a5add08f9e26adaa6390e3ef2d37a1f60875d732184e3a4c09017e9e",
+  "per_file": {
+    "001_北京市.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6495,
+      "neg_new": 1,
+      "sha256": "df08d1bf6811a74807bf15d15b0dcdd25cd33f6d4aae387da85e68ed5184aa06"
+    },
+    "002_上海市.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "cd6e0e224290dfe35372297d3dcbe58a6240fb23d53a29236b97f023de8adacb"
+    },
+    "003_天津市.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "f7ef1ac8047157f51b4cea70987c85a37d7a5ff889a1bac36025e21ce146fe12"
+    },
+    "004_重庆市.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "f5f02b9d8de79b0f8580fe585d73bf94916590333307144f0082b176d0d2d8f5"
+    },
+    "005_保定.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57461,
+      "cum_nn": 1037,
+      "new_nn": 1035,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "5963b0844e3eb11a43b353a1308d4ddae554e5d71fa4c56b804188b6bb4749a2"
+    },
+    "006_唐山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "60ecd9497b2ba4ef4ff5902797abae20f64cee3ca621e7d8fa0404fc63365056"
+    },
+    "007_廊坊.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "38f317338155de0e7ad3e11bac258c9a7104c2bb142dbd42293ed84533f171e2"
+    },
+    "008_张家口.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57470,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6501,
+      "neg_new": 0,
+      "sha256": "428deef93684e8950c17eed46c3c79fdce85f048f0821e048d1995db39c747fe"
+    },
+    "009_承德.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "c55e488934d8b3e1c170dbfece72bee69bd5859210674841fd2038550f1fdc2b"
+    },
+    "010_沧州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "3aaa30523ae1fbff171d8027e8021857e468dc7d2769036641ac821ec4d3cc47"
+    },
+    "011_石家庄.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "99ebd81f6a38501e1fc4d92979dec4359e43f6a8dad20fdce8c2bda69566406c"
+    },
+    "012_秦皇岛.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57469,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6505,
+      "neg_new": 0,
+      "sha256": "b92e641106e45fa4799123b0d746168c9f2bb25420812d86635f9f26e9af117d"
+    },
+    "013_衡水.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "1d5686c831d5a84f295fc77b175ddd2a8dadf3467db26447ddcc0f587be69d61"
+    },
+    "014_邢台.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "11b59bfdc239b447b6b9a63ab78cf5eb2def3e2e5b3deac4a81794dfa12eaee4"
+    },
+    "015_邯郸.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "34832a7ddc01194249fb266b9244568cd3096d2a83986f3fe14ed0d434e5932c"
+    },
+    "016_临汾.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57466,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "2257dab5af4e2ba2323f4077afb14518820fb3eef568f2bb8a4d9e248c723ed2"
+    },
+    "017_吕梁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "5cb9d73c5afac7739d9b4892cc3db14c539d24297048bb9b548f8bbdd5d10039"
+    },
+    "018_大同.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57455,
+      "cum_nn": 1038,
+      "new_nn": 1035,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "ebe20945bba8926765ce120453ba1b1a3f084c6f24c6dfc8342f2f8831d51e24"
+    },
+    "019_太原.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "b16073a3326a1d1b452d987f9d90359a26a329601c8f32a34f3a54919448a7a4"
+    },
+    "020_忻州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57460,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "1f178e4398cb2cb299d33eb262867dfc3e3af259ce54106a5cfd579925ef0531"
+    },
+    "021_晋中.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57461,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6497,
+      "neg_new": 0,
+      "sha256": "c10c4cb161f00be7eaaa85e2c60195fdd12dea0180e08315986b2bfd4fa7c178"
+    },
+    "022_晋城.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "27d517e5202ad1895a345d1aea0237fb42f446a69875712af8e092968b994dad"
+    },
+    "023_朔州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "96208995bdb5399f7ff47e0e23d3cdb5a1c9d039ff016595a8f3e6009d108a99"
+    },
+    "024_运城.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57457,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6499,
+      "neg_new": 0,
+      "sha256": "4fbfc5a26137ae092d92f7a7b7ffa6a6c6bab3589e17872a6d10aee46ebbe8b3"
+    },
+    "025_长治.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "db9800378f3b8c404e4120d42b53cc8677bcff4c534e1e7a5ab1ad038600323f"
+    },
+    "026_阳泉.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57460,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "d64f89d035fce1fd5f8549d0948e80dd0e1b533a5c512038eca503ef7efc0c6c"
+    },
+    "027_丹东.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57462,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6491,
+      "neg_new": 0,
+      "sha256": "032ae570e93cffcd3c49bf4d0a6470e8aa2848c975b11076aab8bbc7daeb92bf"
+    },
+    "028_大连.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57473,
+      "cum_nn": 1044,
+      "new_nn": 1041,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "ba732711c4c51c3bccbcd54d18b1585ab0572dac550d479d70cd0e82da7c5c42"
+    },
+    "029_抚顺.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6495,
+      "neg_new": 0,
+      "sha256": "4c8347c6347a54efca8498649105fe92d42ac02cd52a16a211757b874d26b167"
+    },
+    "030_朝阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57463,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6492,
+      "neg_new": 0,
+      "sha256": "7508404924f0c3d9e538b1eb8f200552faedcc07bcf21afcd30683af8a8aa354"
+    },
+    "031_本溪.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57474,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "cfa8de9fe611eb02b623a89886b6edfce1e3cb30d8e2539289a29ef190b648dc"
+    },
+    "032_沈阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1044,
+      "new_nn": 1041,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "fc9871fc137b6695975fc109684e5e257c7eb809c1be53eecde5408b0bc92c27"
+    },
+    "033_盘锦.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57461,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "18605fe85d1959c5a7cf0f4cb83dae5f6a8021d5946603f842eabcd1b93c45bb"
+    },
+    "034_营口.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57427,
+      "cum_nn": 1027,
+      "new_nn": 1024,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "d675d91af43186bdee606565c9f5d62b60306a99bb5b164a17dd92ec334438bd"
+    },
+    "035_葫芦岛.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57458,
+      "cum_nn": 1045,
+      "new_nn": 1043,
+      "air_nn": 6490,
+      "neg_new": 0,
+      "sha256": "81f98bab198ecb712ffa65fedb0bb324ef52de43b0a26aa10d10fa1e91ded2a5"
+    },
+    "036_辽阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "3c30b36d6a06ca3d2b1a4d06315ce5920bd2ee862819bf3ae5b63d956efd5a24"
+    },
+    "037_铁岭.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57463,
+      "cum_nn": 1039,
+      "new_nn": 1036,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "e49f6840086b56fc109d4ecc18df4c327eb7bf1fced33cbc4a7a1745388850ff"
+    },
+    "038_锦州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "7ec2be3f93c5e4985dffbe060b397838bb46c7f7099aa29434b31032e82a7e03"
+    },
+    "039_阜新.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57480,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "7d6def89c39e1823933a6c43a60917c35508cbdf168e9cfaef6cf00f32cc43b8"
+    },
+    "040_鞍山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1043,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "5a03a7a862b2fde71fd681ab92b2910c7f272215149f3a03828f1e585b6557e9"
+    },
+    "041_吉林.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57455,
+      "cum_nn": 1035,
+      "new_nn": 1031,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "aaf121ee9a1cafe60e101716fabd99604508ad3262c47835674aa760ccce01c2"
+    },
+    "042_四平.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "6261abe66ab48d973fba0f1ad3bd346d4b014890cfa6036257dde741da385e17"
+    },
+    "043_松原.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57453,
+      "cum_nn": 1041,
+      "new_nn": 1038,
+      "air_nn": 6494,
+      "neg_new": 0,
+      "sha256": "3a605dbb9b9f7b024dd6ff9cc0b517b9e19d8ea3f84055bb721286041950a779"
+    },
+    "044_白城.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57420,
+      "cum_nn": 1036,
+      "new_nn": 1033,
+      "air_nn": 6471,
+      "neg_new": 0,
+      "sha256": "a53f44a6c683d58fa448dd7f3a2e6a8232ae80c6559be414504032cc50a22e0c"
+    },
+    "045_白山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57467,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "95fffd77fe0211baa6c8ea5ab18fcd507515fbd26a58a6eb2d974cf32239bfb0"
+    },
+    "046_辽源.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "36c9931c8ef941f83843c4b580e5d5dadd0fe0218fe4d57f7131f8e6d1ca4333"
+    },
+    "047_通化.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6500,
+      "neg_new": 0,
+      "sha256": "b2f84c2c4d8f5755bf205678332cca94ff277fa74ca44d350325352ec472bcb8"
+    },
+    "048_长春.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "ec098e99f3ec682e72e05cf5e057d5caa3eeb3a873fd41c2f48b2616e75f8716"
+    },
+    "049_七台河.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57363,
+      "cum_nn": 1042,
+      "new_nn": 1040,
+      "air_nn": 6401,
+      "neg_new": 0,
+      "sha256": "0cff59f6b25fddee74e5659b52392a2c92a899c9bcc1229e600830dfbf996aaf"
+    },
+    "050_伊春.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57469,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6500,
+      "neg_new": 0,
+      "sha256": "f7508ebcf97ceb879bc4f28060d62f658221e999ce205a679dc874f1004241ac"
+    },
+    "051_佳木斯.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1042,
+      "new_nn": 1040,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "aa377a1720507e9084925ae1d991b56e5dc8a723624eaab5f6e75b052b243be6"
+    },
+    "052_双鸭山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57470,
+      "cum_nn": 1042,
+      "new_nn": 1040,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "71777679fda4a60bfe82202fcf7003e2d6b2e56a24edb67ca015cae006b586b7"
+    },
+    "053_哈尔滨.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 1,
+      "sha256": "857207f31f2b01e824f6077d01f5e564b6af79d1a95c8bc0679972cb3d25a385"
+    },
+    "054_大庆.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "e79799c0a602d73955b2de02f5d1f373acd2eec15a671f661981e0ceaef5f593"
+    },
+    "055_牡丹江.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57361,
+      "cum_nn": 993,
+      "new_nn": 985,
+      "air_nn": 6503,
+      "neg_new": 1,
+      "sha256": "cb99db9c3da91544188f1734757080ebe9189a869cf5a9a98e415d60466fe24d"
+    },
+    "056_绥化.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57447,
+      "cum_nn": 1032,
+      "new_nn": 1027,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "7e96bda628c1344bf4827294d34e035a7d85f39b58037f1c58081e47acfcb342"
+    },
+    "057_鸡西.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57456,
+      "cum_nn": 1044,
+      "new_nn": 1042,
+      "air_nn": 6490,
+      "neg_new": 0,
+      "sha256": "a530e49b273d6bc2b10c6744cae70684de7e6312a705b229d684dce0001805fb"
+    },
+    "058_鹤岗.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "4ca9a9ea3da97914f1db34cb8769c50db09c51d87446afe3fee4fec633920190"
+    },
+    "059_黑河.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57451,
+      "cum_nn": 1034,
+      "new_nn": 1029,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "512ca51ab39d2779bfa5d9ecee53e7bd6d332351bf30194dffa2a75dd0ef0d82"
+    },
+    "060_齐齐哈尔.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1042,
+      "new_nn": 1040,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "c546db6dffd47880a57ac68d945b2f6a30f4a1b85a151a6c8c95a2705a88277d"
+    },
+    "061_南京.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "3aecace65a04503069f4c44667d4c572aa738f9fbf9fc451a5a612f960c27ca9"
+    },
+    "062_南通.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "b963f029a1e79a6b77684a106c0cbc2e1cfd5ed9a8bc4b41a254902942437fb5"
+    },
+    "063_宿迁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57419,
+      "cum_nn": 1018,
+      "new_nn": 1013,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "94fd5dde9a89e2e888c9d532670b3cc491457a80e5760b3be1ee102845f009d2"
+    },
+    "064_常州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "037e43fb6d20b35fba2732b84fa4802f4c64162f5a8ac9de394fa7fb0769a013"
+    },
+    "065_徐州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "f40ba6fbc4f5f57eb19e7e34a54e339147106786d3fee98aac23a418643f6472"
+    },
+    "066_扬州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "581b78f3eab6de08369acce14880901a23db86f6a7089efe954e298c40832e18"
+    },
+    "067_无锡.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "1ddf8c714d6e4f716cb5a72112249b11d60e5f966d35b7b62362d75ab41876d3"
+    },
+    "068_泰州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57440,
+      "cum_nn": 1029,
+      "new_nn": 1024,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "e7874dcf94c0a10eb974e9bf40a5304c5401c015b3b725e94a1cf8bd639e56c8"
+    },
+    "069_淮安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "bc691f706b254495b35537ba07f8ec2e89034001a4eba226ffe9a6a412afab23"
+    },
+    "070_盐城.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "6529329abb874e5bed7a03efbd217d5143d79ae7ccf8a2238ef0559cbd3cd6d3"
+    },
+    "071_苏州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "ab5348a57c8b89ae55825bd0dc8573c67539f26012ff3930749d348911dab9a6"
+    },
+    "072_连云港.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "cb728fe9b699dfd00334149c1c84876c1f29bb4a795b5c26c49b92a3378fd7ee"
+    },
+    "073_镇江.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57463,
+      "cum_nn": 1039,
+      "new_nn": 1037,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "0a0df5ae46d0616890928b0a0bc3c284a0d0e59c9f82b9616a3a4ceef6645a7d"
+    },
+    "074_丽水.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57473,
+      "cum_nn": 1044,
+      "new_nn": 1042,
+      "air_nn": 6507,
+      "neg_new": 1,
+      "sha256": "53c1fd3bcc25390655160ae5b43f61494aee94251013378517d6e27ad4a7b3a9"
+    },
+    "075_台州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "dc19ba7543ee176a1a7fd1067e200929576dcc46d4dc68070dc149f5fe1bb4ec"
+    },
+    "076_嘉兴.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1044,
+      "new_nn": 1042,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "3e576dbbc934a80e5234c20235144dc068dd6e1f54e468e6d3523a95f84682dd"
+    },
+    "077_宁波.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "9b8b8954a4d18849800bf80c018969b920723c1658ec6960f5151698d000395f"
+    },
+    "078_杭州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57473,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6504,
+      "neg_new": 3,
+      "sha256": "bbd41eae71b1f438f841c553b8e58062cad4b8e9d33281a0896f6fe8e255521c"
+    },
+    "079_温州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57473,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6504,
+      "neg_new": 1,
+      "sha256": "c9f92dfb840a1f91e9887a607bdb28437938d090927882d16e507f3a4e722011"
+    },
+    "080_湖州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 1,
+      "sha256": "3e4e8a5ac461938062f00aa0943fa061bbd31dcb91adbeba09c6310728575323"
+    },
+    "081_绍兴.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 2,
+      "sha256": "4063880d906f1737d9c8c0df1d337408c878e8933dbe3ec8127e9f9dbca15a30"
+    },
+    "082_舟山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "90622b1ece297037ca111e1e876157f9e2f79ebb426d25980585adb82a3d577a"
+    },
+    "083_衢州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "801e3fa6362298be92c0b8d43ef58caa23e5a5f1f5aed306b570caeb0a9435a2"
+    },
+    "084_金华.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "0f8c8428dc32626bd14e784bd7141f2c75fa59e80597a2e4182f963e0589281b"
+    },
+    "085_亳州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6504,
+      "neg_new": 0,
+      "sha256": "d369ef1ace52ceffe8475fec175d971c25476121aabb54a48ba3b830dee90821"
+    },
+    "086_六安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57369,
+      "cum_nn": 991,
+      "new_nn": 989,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "9c8a2a8a717c93ceeee7689488e8c9454cb2d36874713f9f3902eafaa9d20468"
+    },
+    "087_合肥.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "6b85f97e8d0a300e05d2fb54d0bc2965a91832c8bdbad8319d4d2be487fa4b48"
+    },
+    "088_安庆.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1043,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "acd4dc2bed8bd2debf21dd872548d6a45b8d8747f33f420d43b79bb79bb90142"
+    },
+    "089_宣城.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57436,
+      "cum_nn": 1026,
+      "new_nn": 1022,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "4c709f8438ec500744f7e03d01cc77a44109fb33c24fdc3309179feceedfd1b1"
+    },
+    "090_宿州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "d455103d8420e8b6385c26cd822032fa678162fb1a5596d47770729981e7869d"
+    },
+    "091_池州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57445,
+      "cum_nn": 1034,
+      "new_nn": 1031,
+      "air_nn": 6500,
+      "neg_new": 0,
+      "sha256": "31460855c21380f5e996f65be1458a31666129519d66369e456fd5e18cac74c7"
+    },
+    "092_淮北.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57466,
+      "cum_nn": 1040,
+      "new_nn": 1037,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "6982b88b6e0e5494fcf5c177f8f7f98a1562eb8d1a52b1dba9b06e93945a5804"
+    },
+    "093_淮南.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "d2f0dfb870d053fc7fc51a4d52f99c61bf3b4edb7ff8a0ec703d446b3c6af140"
+    },
+    "094_滁州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "5fbdbe85e03fd0b62ccf2550a55b6e5fbf07a6763920d24eef90b72d06706cbb"
+    },
+    "095_芜湖.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "676c876b4097c51a2eb604238b50df815b351c6a070075ca4057478cc542c23b"
+    },
+    "096_蚌埠.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57461,
+      "cum_nn": 1038,
+      "new_nn": 1035,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "f9cb209c3f157ea56e85398837315e708ce96d65bc2aee651f027b69b8b1d47b"
+    },
+    "097_铜陵.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57467,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "b782dde93969eefc34aa79c9f0d7e44d095474332c5028c3773cbbe46889ab7b"
+    },
+    "098_阜阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57444,
+      "cum_nn": 1030,
+      "new_nn": 1025,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "5fd4b80af943dd0faa8d2ec263001eb8c7628419d74a88cd8c23600b4b20831a"
+    },
+    "099_马鞍山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1043,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "7ebd79cbf4d7638a0815bb2bbfc680ec19e764d602a6635c0ea754bdbb64a8c1"
+    },
+    "100_黄山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57480,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "0d647f7eaf73e1a5b9d9b817c4d5aa2f80fe24a5bef67d89c7ccedb86d862f4a"
+    },
+    "101_三明.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57474,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6505,
+      "neg_new": 0,
+      "sha256": "b5cc4ca769e899356f54a579c09fcbf8c4ae07c139c7a42bf1908b13b28ba20f"
+    },
+    "102_南平.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "e0caa5eaffa9e5c3c617bed2d4f5c95fb8f27e95d4e6c81054ab18454e8e77d2"
+    },
+    "103_厦门.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "2423ea7551c321cdcfae5c895ad7ac249d9918435625876a97434ac8a949e8d2"
+    },
+    "104_宁德.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "45b471d5e4e70b59a40580b0cc71460a595d4f1c9287349831d7c1f5daf1b455"
+    },
+    "105_泉州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "c9e5475effc323255ee1e071d87c802c4b82167b6ccf4f30c72f8592e032374b"
+    },
+    "106_漳州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "671bfc2776fe0af0ce40757dd3f5d79eba2966ffb2419086315f81434314436b"
+    },
+    "107_福州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "b4e2b940f0817e94978ec980431521f1fa8704a51badef826dc38a58af3e9f6c"
+    },
+    "108_莆田.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "1982123928e9fe576e9ca915b0834ea032fa074c3944a10519e1e81ac228b96b"
+    },
+    "109_龙岩.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "55b3a820a29bc93b9d79caeb78afe94491345265699ac4ed1eb27fee33a2ba11"
+    },
+    "110_上饶.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "90b4af269bea140ccfc79439ecaed94f0675bc3a186aa5c18ecc2af9cd8d8b06"
+    },
+    "111_九江.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "6b37627afe7e39c5f6a4bf8c77c6cbe5e991e9499ab0949fea545985af5c14d8"
+    },
+    "112_南昌.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 3,
+      "sha256": "5ec1a9e67bab732a5f2ec733a31fb2605522689004c3a88d6b1ebc4e327cadef"
+    },
+    "113_吉安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "df31362a3e2353d435326d62dff1e510ec75b6ccdc2147212c4ccfbf8c603c1f"
+    },
+    "114_宜春.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "03c215ea584541e7cd4aa89ed44529bb8d87f5302705ca8db49999dcd056d77c"
+    },
+    "115_抚州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "0292d4967d4cca88eb3ede12553d848064f9fba4bfb1b50e86685c60f7296dee"
+    },
+    "116_新余.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 1,
+      "sha256": "4a159d33f1971988359ea1a2b1f8a50636699dc465bfd00b2fff5527d7e789e1"
+    },
+    "117_景德镇.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "e8ddba934e7db6698b18c0368c4f118b7975d5281eaba9697e0b8c98beb6570a"
+    },
+    "118_萍乡.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57473,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6504,
+      "neg_new": 0,
+      "sha256": "b1084e2f79401de84bf8278776d4a1ebabecf71801105569c14a4d508382ff1f"
+    },
+    "119_赣州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "5d89e48ae02949c5faaff220d402a14b0ef93c5b33346d4173abbcd1e1ea5664"
+    },
+    "120_鹰潭.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6495,
+      "neg_new": 0,
+      "sha256": "d97949ce9936bb114fdfe8804772ddc5cd3d53fa98c9d0874b27cd7c74908c16"
+    },
+    "121_临沂.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57433,
+      "cum_nn": 1033,
+      "new_nn": 1029,
+      "air_nn": 6491,
+      "neg_new": 0,
+      "sha256": "fe8697c5b5ca51878583353238fa996b98df3d2a5d415973fc0d804857835e94"
+    },
+    "122_威海.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57456,
+      "cum_nn": 1036,
+      "new_nn": 1033,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "cc617699c28218bcf2b53ca09b3f5d5210a87b6cadb644fb3406031cdfa75c2a"
+    },
+    "123_德州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57452,
+      "cum_nn": 1037,
+      "new_nn": 1035,
+      "air_nn": 6500,
+      "neg_new": 0,
+      "sha256": "e6824c7222d27d275c88dddade7add8e8452ef43e7ada8838c88422eb6d1df53"
+    },
+    "124_日照.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57426,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6468,
+      "neg_new": 0,
+      "sha256": "46a2d2f67c7ed93d647562835745d2bb19c385dd0f05b67e2f8ea5297491341f"
+    },
+    "125_枣庄.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57430,
+      "cum_nn": 1033,
+      "new_nn": 1027,
+      "air_nn": 6490,
+      "neg_new": 0,
+      "sha256": "edaf2059977b2cfd27db5f4a6dbca880ffb4fdd57a079395125c566b66740b20"
+    },
+    "126_泰安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57474,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "67d180b93e5fdd64ab25adec39f90ffca7131f0cc1cad6d7b77f5564e7fb7011"
+    },
+    "127_济南.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 1,
+      "sha256": "5326101186be3321750d37c956564a50b24bab4b060fdc5def062c655fc84768"
+    },
+    "128_济宁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57437,
+      "cum_nn": 1035,
+      "new_nn": 1031,
+      "air_nn": 6491,
+      "neg_new": 0,
+      "sha256": "fc7a4c51f88754d20195fe6a2032e097d6baae7660f61d5bc26d1179cfd3e755"
+    },
+    "129_淄博.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57460,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "e69cad4e3d02e97bb3217fc430e83f2262e118e5304fd0dcfcb10d15dcc0bcc1"
+    },
+    "130_滨州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57446,
+      "cum_nn": 1036,
+      "new_nn": 1033,
+      "air_nn": 6497,
+      "neg_new": 0,
+      "sha256": "738e52e432a0e5a228705f8bb01e68b638b4f0a0df3e29548c1de3270fbb4522"
+    },
+    "131_潍坊.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57467,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "ebcd13693de6a6d097f1010bad25fd26a428e5d6862107428dbd567cd6827ab8"
+    },
+    "132_烟台.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57446,
+      "cum_nn": 1031,
+      "new_nn": 1028,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "5b8bc2710e94811ddf8cd274057f215b0497a6feb31fe3d1c5b7916c0e335fd2"
+    },
+    "133_聊城.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57459,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6501,
+      "neg_new": 0,
+      "sha256": "a90d272f03963925c76af58c42f2673cb5345a93c31b2f0c43f2be6cb0254995"
+    },
+    "134_菏泽.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57437,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6479,
+      "neg_new": 0,
+      "sha256": "d97f0e253029ba442deb56ced27ba11463d5223c0f3b64757b5aa0a4f90891b3"
+    },
+    "135_青岛.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57480,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "9919d447a05964d471fce0bb6c530b85fd15bc669b63489d15c5cf36079ff6e9"
+    },
+    "136_三门峡.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57460,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "370baf481fc042a0c10d34d15862663a00c35ce3f644006aabddf233b8950c28"
+    },
+    "137_信阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57429,
+      "cum_nn": 1023,
+      "new_nn": 1018,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "72add445a882056636091b029db1e113be29253e22eef31bbe674fa5f6c983b8"
+    },
+    "138_南阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57480,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "4b4f07e4807ee853d8e85922e5c4936f14533617e9cea56b6a948d01f49b1e06"
+    },
+    "139_周口.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57457,
+      "cum_nn": 1036,
+      "new_nn": 1033,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "25e22f901e19728043acedc968492ad4595b59f01b1af1111d4621d5bf07fa90"
+    },
+    "140_商丘.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1041,
+      "new_nn": 1039,
+      "air_nn": 6505,
+      "neg_new": 0,
+      "sha256": "34c18e8f556146fd72946477d0441cd76a960a037c47c771eb2bbf01287b46eb"
+    },
+    "141_安阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57428,
+      "cum_nn": 1022,
+      "new_nn": 1018,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "3b1f9eafd3a4942168a95d668f7539c85a3bc2b82752a2f1e25007da451c91ac"
+    },
+    "142_平顶山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57421,
+      "cum_nn": 1023,
+      "new_nn": 1016,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "3f978a84677712ae2ac566165255399d36e1150c35383a523965101b67dbe2b5"
+    },
+    "143_开封.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57468,
+      "cum_nn": 1041,
+      "new_nn": 1039,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "37bdc6b1687733a01e0a6a31140bd775907fa387ddfcce507606815fd965aa7b"
+    },
+    "144_新乡.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "5f6f42ba34678e70140e68384d0791e0cd9d4fb6f7f1c36f09ba13c0ded42801"
+    },
+    "145_洛阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57455,
+      "cum_nn": 1035,
+      "new_nn": 1032,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "ac0bfe41361cd1e2137fe9a7f6b0a2e6f51c7d530207d7b4cdf0275c7d7e1151"
+    },
+    "146_济源.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 50958,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 0,
+      "neg_new": 0,
+      "sha256": "d73bdec9d0cbdc31e64ddeeab58eb9891633bce8d4050ca2cd7521de0739f70c"
+    },
+    "147_漯河.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57432,
+      "cum_nn": 1024,
+      "new_nn": 1019,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "211d4c6f8e5a2e51ff339e59ddfde59194acc85517ba228829f4859b8bccdb46"
+    },
+    "148_濮阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57436,
+      "cum_nn": 1028,
+      "new_nn": 1022,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "ddb4f99eabf9e61be457db7c1319d9c62b06b15c7bdd398f377d717d2af62703"
+    },
+    "149_焦作.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "676bfa27b6c3ed1f37a6415c91cb4026bba88d70afef41c5f69361d2967322b4"
+    },
+    "150_许昌.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57462,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6491,
+      "neg_new": 0,
+      "sha256": "e8f259129547f9d8ef57bfbd64fc0e5d08e2c5c34bf69375f10e8732edc17de3"
+    },
+    "151_郑州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "8803af705397286ce26de11043f76550c293a764694daff21cf21d886a5d36ad"
+    },
+    "152_驻马店.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "e48fb67d92b14655162abc3c7475aa9cddd306c8cc75df37985b5dd8411dc0ea"
+    },
+    "153_鹤壁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57480,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "06d8420a5cfbbfb3688611752380de79a1c00b9e31ac1be94272972cd133c2b8"
+    },
+    "154_仙桃.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 50971,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 0,
+      "neg_new": 0,
+      "sha256": "ce41324fdb489f69a4d91f36ef065f80bed3e902fec9da37b379bcaefafc3056"
+    },
+    "155_十堰.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57480,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "6634121fd27876096767ea76346ace3a9a59c7752ff174fedc5b3fe433589000"
+    },
+    "156_咸宁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57480,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6509,
+      "neg_new": 2,
+      "sha256": "43d4da19a928a4ab6f7e66635e0c30d5b6175beb54a4647a35c90a4c04f49d7a"
+    },
+    "157_孝感.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6507,
+      "neg_new": 1,
+      "sha256": "53c68c38846bbe41796d2cec04d0d680bf27e1f562998fb2f4dbb2b98b976e23"
+    },
+    "158_宜昌.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57473,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6502,
+      "neg_new": 3,
+      "sha256": "b46e29bbdf97eeafa6ce7cb92903661b64f9a7098dab2f30fff5561254d22209"
+    },
+    "159_恩施州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57470,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6501,
+      "neg_new": 2,
+      "sha256": "ef04779287055d35c5051ee08dd12e8facd025fe4badb6115c1883f01fc1c330"
+    },
+    "160_武汉.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 56345,
+      "cum_nn": 1027,
+      "new_nn": 1025,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "903aa8407c0e0207ef9104753ee742ed226fed615e1fcdbd9a160ad720af54dc"
+    },
+    "161_荆州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57460,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6489,
+      "neg_new": 1,
+      "sha256": "644d7c7156b862636f2f18497ac13fe1145065b028c7c798379fed2a6436323c"
+    },
+    "162_荆门.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6507,
+      "neg_new": 4,
+      "sha256": "0ad754db24472c79181f4ef00511c30c1dfdaa541f9667dab573452d89f3a1b9"
+    },
+    "163_襄阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "81ece4a03ea02c60b52b4b927d3e0997c8ecaf8a4f247d50d7b01475b2d98ff9"
+    },
+    "164_鄂州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6505,
+      "neg_new": 1,
+      "sha256": "471482c2b380c4926649c78416c936d57fb779468799bfff6078d57994b4f142"
+    },
+    "165_随州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "85094a3c72c4987409848ded4f4135ccab26f7f21dd7c24114d0dddd56b519c7"
+    },
+    "166_黄冈.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6504,
+      "neg_new": 2,
+      "sha256": "0e1419800c9ce9a1ee47b6d15398214c9f3186f5b48639997668be343a38be72"
+    },
+    "167_黄石.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57479,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6508,
+      "neg_new": 3,
+      "sha256": "eeceba13f4d4c2f3047f5b96d05143f080e139057a82611d4116900818560d5a"
+    },
+    "168_娄底.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "2607142886986397337dc74edccfd8262e5710be9877684eea37cad3c98fce56"
+    },
+    "169_岳阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57459,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6490,
+      "neg_new": 0,
+      "sha256": "fb2c914432f3c9dc8146d4172263900746c49cb1039ab8117da36aa35ab9b697"
+    },
+    "170_常德.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6495,
+      "neg_new": 0,
+      "sha256": "819c83abf08c0e7342d0d3148f4e64a66fb08c9b56037f5cb9c5714d377e75bb"
+    },
+    "171_张家界.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6495,
+      "neg_new": 0,
+      "sha256": "51cfb2e541024aa438528723aa40175e328480654e404e536a13c31fbf942975"
+    },
+    "172_怀化.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "907d578b627cba09be3ca85be0f1c911f9726f34563ffb927d49e0307d46e441"
+    },
+    "173_株洲.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "672f79952d0ba810991da27ddc4d637436e60b6193b7aa936bb55eeef1914cdc"
+    },
+    "174_永州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "c2f32a5d17e41a4d58204350aca559063dc2ba1f474396e7d82f917e6bbf998f"
+    },
+    "175_湘潭.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "c99dfbf81751c734836f701d5cffb87bbe7706246838a67f3741f4d29f1fcf04"
+    },
+    "176_益阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "19c82b4562285f24e4a3c931a4ba8011d3951a8fa2d8bdcebc76c2aadd790b48"
+    },
+    "177_衡阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "3f0b273453a3061245ce9ff0ab059542115d8d4d7e33626ff824bd196cf9b073"
+    },
+    "178_邵阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "f921ee956efdfe2b607f73afb0835b04e479d914d70f235dc66f3f1915475904"
+    },
+    "179_郴州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "d8d7dde07bbca34c3015718991d0ea0f83cf858684fcef97ad1d5c74a1086686"
+    },
+    "180_长沙.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57481,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6512,
+      "neg_new": 0,
+      "sha256": "de41e52e01e737e45b7fd32c965a17a3ee50b31efc588bdb99f9374ba2cfd617"
+    },
+    "181_东莞.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57466,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "618bac884436cf29cfe4be86969a5aefc768ecf728dbaa65a63e9fa7480b2634"
+    },
+    "182_中山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "22678b8912e7863d498fe6feb9a1f71ab5e024f2d5ba2098cce5d3efb5703285"
+    },
+    "183_佛山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "d7c86ed3014d41ade91b193e14a25f6e3d5eb62ea1d690711daf46f473e75446"
+    },
+    "184_广州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "acc09ed62ed31dca1d5ff83ec9f26354f794d1614e501f2050d75552f85b6f0b"
+    },
+    "185_惠州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "9c44eb78e7520683872fbc72421e0b3d127c7260797ac14805efb30720c2ce49"
+    },
+    "186_揭阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "bf5f17a1e88b898a09eb721af25a7eae88f18bba120ebbbcf079fa593a447289"
+    },
+    "187_梅州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57463,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6494,
+      "neg_new": 0,
+      "sha256": "1f63e0b92b1a2029501f019ad0f2bfb4da356360cb4f35ff8886a8641cf368f0"
+    },
+    "188_汕头.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "fc50b703a2f9b0fcd7f775901c7a91f32835517c2a1417db05a72e6f68704be8"
+    },
+    "189_汕尾.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57458,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6489,
+      "neg_new": 0,
+      "sha256": "da594dc811ced50c1666821cc443a8a940b59c660ee4f536af46d97ffe584d6c"
+    },
+    "190_江门.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "dc7857485e0351263e5979737af56965d04fb09113dde10d9a58798d910d07a7"
+    },
+    "191_河源.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "fa6de379e06eb9957a4ff9e75647971e19baa69b535b2cf28aea86b40c65e541"
+    },
+    "192_深圳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "4c0eaef14ba6ce1e7d5cf1982189f713d7d5b519eb9da36f8f6d2921b682373b"
+    },
+    "193_清远.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "859d75ba4b9e74a2cb0c22dec3e6430d3d30ba9b23cdd8f7a1f6527d7e96a613"
+    },
+    "194_湛江.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57459,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6490,
+      "neg_new": 0,
+      "sha256": "5035e27127a66955c637a3538453b47a0a57c8ea55c3a280b510f4dcdf2d40af"
+    },
+    "195_潮州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57461,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6492,
+      "neg_new": 0,
+      "sha256": "7941968d78e0d0a536540209930bbbb1b6318754fc9477c93923226c14cfc773"
+    },
+    "196_珠海.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 2,
+      "sha256": "ca61a86152a8da883b82ac4f40141d3727817e8dcdc12308e33e678add6577b0"
+    },
+    "197_肇庆.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "090a7d42c71f75ad56852a3a163d296c75a71dfb87d75624d925764b9d3ad69b"
+    },
+    "198_茂名.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "ae0bd3cd82be4ab99719efab3d90df471c9753dc2200216b8d3153fd3f228a5f"
+    },
+    "199_阳江.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "cfdc822718ab3884d531f5aacdaf5b7a42a83128f2fd3c389584ee7f6600ca03"
+    },
+    "200_韶关.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "1bb322fb7e1c5d2beb64e5fae9b08930c1a5f53d6f3690bdd66e134961ce1263"
+    },
+    "201_三亚.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57473,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "ecad6c3c8412ad25e724a21dab845ebbb4512722f93dc16188027a9b58660c6c"
+    },
+    "202_儋州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 55282,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 4311,
+      "neg_new": 0,
+      "sha256": "5106e86f689446efa2faab9e1a9798c76b202e51d0d856e933458d01befa8a55"
+    },
+    "203_海口.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "01bedea00e9e4df340ede4e8cda9f01a8ee110689d2f9be1b4e8c1cd1566678b"
+    },
+    "204_琼海.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 50971,
+      "cum_nn": 1046,
+      "new_nn": 1045,
+      "air_nn": 0,
+      "neg_new": 0,
+      "sha256": "54195bc4e5a0aac6bbc84ed19a1b3213ee10bde078b44663b609d9815563cd9d"
+    },
+    "205_乐山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "6556f3d9a27e56dba780973b0577daa83b7d92c8bd694ac99ac6eb3076abdbfd"
+    },
+    "206_内江.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "2338ecb33a8adce99a791d15754ad7797b84412f850b86387fc0565d4d85deb5"
+    },
+    "207_南充.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "be9cdf896576f09eccd1b5e7cdb432e0c743cca90e1b995e359590002df25b45"
+    },
+    "208_宜宾.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57409,
+      "cum_nn": 1023,
+      "new_nn": 1016,
+      "air_nn": 6490,
+      "neg_new": 0,
+      "sha256": "d379c2cef0e4348819e6b315c0fc0f0040288f77f8fbbb89031b2e934d3b5d23"
+    },
+    "209_巴中.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57437,
+      "cum_nn": 1028,
+      "new_nn": 1021,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "a5134f48cdd9d260339998745528cdf0d7b756196a3c4613993d7fff86e7f3e0"
+    },
+    "210_广元.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57440,
+      "cum_nn": 1028,
+      "new_nn": 1023,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "c5ba41ea7085a88dff030225b77d437ea845f405b9db3c4da9ab97dfae673dd0"
+    },
+    "211_广安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57457,
+      "cum_nn": 1036,
+      "new_nn": 1033,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "1d38cf7d003f9b05cbcdb0e43b3ed1a7dd1a1957045c0e62f279c9d661ba7eaa"
+    },
+    "212_德阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "2ae25b3977e73c3f18d5fa9ff564b52faa148187b68b805cbdcbd5c4905f0cef"
+    },
+    "213_成都.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57466,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6502,
+      "neg_new": 1,
+      "sha256": "d6aef925146f2d77adfaef869a678e459acde33a5bbcc81575e6f4a89f10fff1"
+    },
+    "214_攀枝花.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "be46e2f99a3fc4550e433c0d5c5a100f583f8059397bea12319169f5649d9fc0"
+    },
+    "215_泸州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57466,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6497,
+      "neg_new": 0,
+      "sha256": "08967b27481a284d7c8b0913e67873df3fcbd1dd2a06aa7f9e5947ab7e5a7dfe"
+    },
+    "216_眉山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57433,
+      "cum_nn": 1026,
+      "new_nn": 1019,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "7b6e5fc393525bee12bd059e69d879a036d09001996234b7fed7818c2e819184"
+    },
+    "217_绵阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 1,
+      "sha256": "5f8634904e0ddc652d9a47b45043907efb306bbe311160638660fbb9359a35bd"
+    },
+    "218_自贡.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57466,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6497,
+      "neg_new": 0,
+      "sha256": "28baf51ee28624251a70bbc55b05b620a12b3c78fba9fe9a73aed8e4e7613d2e"
+    },
+    "219_资阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "954cfd5d33da23bfd1dac13ef36dd3d7e432706146a24935da428ab05bdb366a"
+    },
+    "220_达州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "9626652ed2dd35a19577a0cbff81c9f9559026f1ed459304b296f2234b05d752"
+    },
+    "221_遂宁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "cc9a95a57f6c4cdf1dc845500b71fb120c8ef7e991948c9c94212d1bb8b9b697"
+    },
+    "222_雅安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57448,
+      "cum_nn": 1032,
+      "new_nn": 1028,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "d1537004abed52c884d153d13de5860247e6c392ad847c82394c55a77e986d0b"
+    },
+    "223_六盘水.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57449,
+      "cum_nn": 1032,
+      "new_nn": 1028,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "008bb0cbde8e49ade668ae1e451ad7d283d0204085809fc9aafa76f912d674cd"
+    },
+    "224_安顺.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57422,
+      "cum_nn": 1019,
+      "new_nn": 1015,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "19d1d5f4bfdb4d2ab6f3f85e7088f21256f940a264545b501dfd53f8bc67eaaf"
+    },
+    "225_毕节.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57423,
+      "cum_nn": 1025,
+      "new_nn": 1018,
+      "air_nn": 6500,
+      "neg_new": 0,
+      "sha256": "c10464a525e1f6941ecbee0f8e9ac94a044243b35367d0f4073e2bfc42e3f147"
+    },
+    "226_贵阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "e93d636820187a95e6311f823771c23356b7dea85d3e9aa145018b08aa29451a"
+    },
+    "227_遵义.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "5d09cf03933d98e27a48b60008c211e7726d914e40ffbb6d126b90fec7bf91ce"
+    },
+    "228_铜仁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57433,
+      "cum_nn": 1026,
+      "new_nn": 1019,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "f792d3ad9fdfabc43888661a24567ab0aa4262536ef018deb0c4005761c169bc"
+    },
+    "229_临沧.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57455,
+      "cum_nn": 1035,
+      "new_nn": 1032,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "921ce40f0806eb51cb6dc1c05872163903fbcb94b3752bd2c39912cfaf187f76"
+    },
+    "230_丽江.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57448,
+      "cum_nn": 1039,
+      "new_nn": 1037,
+      "air_nn": 6492,
+      "neg_new": 0,
+      "sha256": "4653bae53c51444559374c7cb03783ca013c9bd72b178e91822ee3b027ff46f1"
+    },
+    "231_保山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57457,
+      "cum_nn": 1037,
+      "new_nn": 1034,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "a7c4dec6c0314a52e5768d021beaa559d19b1abd2f8e99e63c3bf06dda9bf587"
+    },
+    "232_大理州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57447,
+      "cum_nn": 1032,
+      "new_nn": 1027,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "00d53a3bc726f83554894e4ab68cb2a535f3d4d99f1b3161bfafe79911379a37"
+    },
+    "233_文山州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57419,
+      "cum_nn": 1021,
+      "new_nn": 1016,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "3d159913e98109afc54b1e69f005936f8f165f6d295a6762fa9ddd67f719ce15"
+    },
+    "234_昆明.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "77d5400ccf3776d21f65fbedb95b34c0a2f8eb569e25c64b9cf17d106e8e34d8"
+    },
+    "235_昭通.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57375,
+      "cum_nn": 1021,
+      "new_nn": 1012,
+      "air_nn": 6462,
+      "neg_new": 0,
+      "sha256": "3000ec69e1505e71dfcafc486538ee830abe1cba3ba645854e262536eb81e79f"
+    },
+    "236_普洱.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57429,
+      "cum_nn": 1026,
+      "new_nn": 1021,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "8e9253435c1b15c3dbff9b56a0bfdea945e26742e4ccb81ac50f6616361301fc"
+    },
+    "237_曲靖.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57452,
+      "cum_nn": 1036,
+      "new_nn": 1033,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "b825429cf28e1a66b8a7602f1107c8b8f03f37e5aa80d7cc53b3d0c47c2ce8bb"
+    },
+    "238_楚雄州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1039,
+      "new_nn": 1037,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "be8eb85bdf18f8d6c1575dbd10ab27260948ef2257ed7d799b8c21c12cb9347c"
+    },
+    "239_玉溪.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57439,
+      "cum_nn": 1037,
+      "new_nn": 1033,
+      "air_nn": 6489,
+      "neg_new": 0,
+      "sha256": "550bc6b657e34fa670431534eec9ccc55bf3deeb26fa6eaaa1cb553c45a0655c"
+    },
+    "240_咸阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "2011d5d81d6eb4e4b90a30fdd5b5fdeefd834d991d2f7cec26f097adef5facbd"
+    },
+    "241_商洛.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "91b82a3a7bd5ad4010d3f2e716f5c9de259d13f13fe4b55d5cbedf529f9e484e"
+    },
+    "242_安康.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "4cd3a32fe008120eb4bef2f1f6c062c073261729950f67b3c91a5f3683bce0a2"
+    },
+    "243_宝鸡.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "8ede0af07a5a9b95df252820fa4e0af43f0f01913ec61f144606701323fbfe2b"
+    },
+    "244_延安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 1,
+      "sha256": "da0822468388271d4bbd2889c6c3c7308194f781583ee9d93065bad13aaf2d87"
+    },
+    "245_榆林.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57470,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6501,
+      "neg_new": 0,
+      "sha256": "b5fc005137af9459a778381a588a7633ec18a98fc1ffd6e65885a742ac3395ab"
+    },
+    "246_汉中.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "101af2bd0cf504bfaca81f5d7e25c5a303446c43ac1f1c87fb4ee548aede8baf"
+    },
+    "247_渭南.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "85458a072a64fc1bdebb7dfe5393e6171431bc42b4e61984d9372cff9b01cfd8"
+    },
+    "248_西安.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "e09565755910a028a0b4703467020338df5c3833eee16f89369e228cffb46674"
+    },
+    "249_铜川.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "9d65cf0b63f68aa2093131fb15c082dcbb737416738bf4420add5dd9fe56e1ac"
+    },
+    "250_临夏.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57453,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6489,
+      "neg_new": 0,
+      "sha256": "f517f85c0d9ebd89b3d719a6aa7a0840a3373030c338b786d2ab6cb30e226129"
+    },
+    "251_兰州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "99e61d189244308d191a6aade4bf604e3cc37abcbc1d3b71545a6d3f1b12c91f"
+    },
+    "252_嘉峪关.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "7ee6daf445fbf09a6b97be732ffd9be4b33ba261c9fdbbdcd76c0b5ac33e3a5c"
+    },
+    "253_天水.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57466,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "2f6ba682e9aae0bc83e627971548318dd844d3c95f084278e723fd8e78f6636d"
+    },
+    "254_定西.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57452,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6488,
+      "neg_new": 0,
+      "sha256": "ba92bcba5b7bac627d56593835f346f1f47481d4ead3bf8bf4db18f67be44f7a"
+    },
+    "255_平凉.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6495,
+      "neg_new": 0,
+      "sha256": "ec8f226d9a919691c397e57c7244563fba6c9022853b1f80e5322abc46f4a5dc"
+    },
+    "256_庆阳.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "f92e462dde74fe1f8332ee5d1b22ceba473cd88422b5d823aae6446f6b0e1818"
+    },
+    "257_张掖.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57447,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6478,
+      "neg_new": 0,
+      "sha256": "0b4d213f3618758933b8944c617c45af5be51198759c1297245a271927ad5441"
+    },
+    "258_武威.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57470,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "00dcb93f1a6270803cf276dc02e9e0d72862b80634ddc5415a7a40b48d35aa81"
+    },
+    "259_白银.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57462,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6493,
+      "neg_new": 0,
+      "sha256": "16e633960d96f292b035b92d1e782b977a6808c5982c8581935d822cdf9c0d15"
+    },
+    "260_酒泉.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57475,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "883818790622b4c655ad6438b828a2a92a1dfb0a1a62154a4c282fd220e446b2"
+    },
+    "261_金昌.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57470,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6501,
+      "neg_new": 0,
+      "sha256": "37e48f3823a747cf256d2ff91ef24074d765670594d66e63c8a66a37952a1c2d"
+    },
+    "262_陇南.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57065,
+      "cum_nn": 1033,
+      "new_nn": 1028,
+      "air_nn": 6124,
+      "neg_new": 0,
+      "sha256": "11d1b346ec08819a1af3bf08408f2e57ff12bfb8fe18910dc0140e9f3becec9e"
+    },
+    "263_海东.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 56705,
+      "cum_nn": 1039,
+      "new_nn": 1036,
+      "air_nn": 5750,
+      "neg_new": 0,
+      "sha256": "25584c04c1014c0e8d16dce4831461099dcf5f0467b85b724acae9cfa9f93fe6"
+    },
+    "264_玉树.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57045,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6081,
+      "neg_new": 0,
+      "sha256": "2322a1fa46d431284a7dd191d032483c598a7d568566ed8730cb0b58023644ab"
+    },
+    "265_西宁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57452,
+      "cum_nn": 1034,
+      "new_nn": 1031,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "a1e7de10b84370df32bf5de4952b81026ad699e0e5b508e9e2e07741ed757929"
+    },
+    "266_乌兰察布.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "0e9352398d2b100d60dc57a79bc7fa5edfea1cbcedee140ed5d6aa76a5c6738d"
+    },
+    "267_乌海市.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57454,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6485,
+      "neg_new": 0,
+      "sha256": "4efb0afcdd453807893121c49dcb33b3749a688628396394921deae5f5baf391"
+    },
+    "268_包头.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57460,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "1a42603ec2747f70444a4c5893e40a942771916a4f9154811ac730ff67e71b77"
+    },
+    "269_呼和浩特.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "8fc2dfbfec2dc31fa91b97d871470b33802c4a956b7d9ee69cd3ac3bfcef0cae"
+    },
+    "270_巴彦淖尔.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6496,
+      "neg_new": 0,
+      "sha256": "26460629567ebb6445a99983ed8d9a72df379f5674b21a6b35dd81d43d9f5958"
+    },
+    "271_赤峰.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57452,
+      "cum_nn": 1037,
+      "new_nn": 1033,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "0277236186c4695be5d61d3d002a2e7e8b0c7457f21978828f6af15408cfdbe6"
+    },
+    "272_通辽.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57436,
+      "cum_nn": 1043,
+      "new_nn": 1041,
+      "air_nn": 6472,
+      "neg_new": 0,
+      "sha256": "0871d5769942eca1fc1cd7ca55971cd9ec28e7b694c3a4d217d0a3ddcb3b5e21"
+    },
+    "273_鄂尔多斯.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57443,
+      "cum_nn": 1038,
+      "new_nn": 1035,
+      "air_nn": 6490,
+      "neg_new": 0,
+      "sha256": "e49ac842aa3e6a6c9165e74975e396de75a758fe6d6898f68c5c811a68684f83"
+    },
+    "274_北海.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "eba3226f938ea1c1dbe84974e3b287670a72c14170e41ae172cb28080718183d"
+    },
+    "275_南宁.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "0a367b66a1f2f8514ad5bfcd5c4a69608af387d5cbc170fd665775f59ebf5d06"
+    },
+    "276_崇左.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "9a4d4fe3264a0df807f15f5ec0198f21e20606504f586cb0cca5724866bf07f1"
+    },
+    "277_来宾.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "49d441237639c352e2e960c6d79a83177a4acec4195f106592ef8798ccd332ce"
+    },
+    "278_柳州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "2da907eb947132193ba8bfdfc8a6d4cfd229faf0610080a22713a3b7e1546b85"
+    },
+    "279_桂林.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57472,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6503,
+      "neg_new": 0,
+      "sha256": "3ccb5dda970c2ced59417a121b5e79edee43d1ad35dab7469f87b670afa5ff3d"
+    },
+    "280_梧州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "cbb1251cfef94158afaba4b27e8d87f41257a8f695668a2bc15a0a0d6cc497cb"
+    },
+    "281_河池.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "68425ae05120ac15abf331a4dc7509ede7e5fa041cf0a9030b93ca30f6954549"
+    },
+    "282_玉林.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57471,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "0833e8a6a7aac802e5d22d180772fe51b47b811c06b8a625bc3f9c503161a87b"
+    },
+    "283_百色.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "26cd8646adba519a2a81806e721e6525440c3c387729c4e205dde0626751b79b"
+    },
+    "284_贵港.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57470,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6501,
+      "neg_new": 0,
+      "sha256": "a07d46188672bd13762382358039d47ba1e42bb80598715e97788fda76bae918"
+    },
+    "285_贺州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "fb60f2ce600daabbf62752cb56b7a2e20fa3a66acc69b49c2907156471f53a1e"
+    },
+    "286_钦州.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "daeb9b1d0112daf391a69b11d19095f235b57afccd011cc8ce636b7b314b530b"
+    },
+    "287_防城港.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "4b5be0bedda476260262563a27f78ff5e9281b114cf39eae38aa1f9dd88049e8"
+    },
+    "288_山南.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57438,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6480,
+      "neg_new": 0,
+      "sha256": "64c5fed49b4c6baeb22fd6c9c3961fcf547dc4f953a12907055b343b1adc2f29"
+    },
+    "289_拉萨.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57430,
+      "cum_nn": 1025,
+      "new_nn": 1019,
+      "air_nn": 6506,
+      "neg_new": 0,
+      "sha256": "7d4767bca5ebcff83eb4eb8dc1ffa2245a7dd7d0b619cd0d1c1ab5740ae8df60"
+    },
+    "290_日喀则.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57318,
+      "cum_nn": 1041,
+      "new_nn": 1039,
+      "air_nn": 6358,
+      "neg_new": 0,
+      "sha256": "e9fa6f1835e88e0848fef7cba59193deefe266ab12706c469268b5c98a68253f"
+    },
+    "291_昌都.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57295,
+      "cum_nn": 1024,
+      "new_nn": 1019,
+      "air_nn": 6372,
+      "neg_new": 0,
+      "sha256": "4e1ae735ee17068343eeaf78fef4de1cff72c7e0dd3285fb7d99c279ec11f4a6"
+    },
+    "292_林芝.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57456,
+      "cum_nn": 1040,
+      "new_nn": 1038,
+      "air_nn": 6498,
+      "neg_new": 0,
+      "sha256": "b993cabd252f03a85928781b85c81ffd2c759b16c648d5ddf0f9610cb43bf4b9"
+    },
+    "293_那曲.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57448,
+      "cum_nn": 1039,
+      "new_nn": 1037,
+      "air_nn": 6492,
+      "neg_new": 0,
+      "sha256": "01e40fd5fe934c5cf883568d070b0f727bd3d197c3eaf18c7ef11a4c27cc8ae7"
+    },
+    "294_中卫.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57454,
+      "cum_nn": 1038,
+      "new_nn": 1034,
+      "air_nn": 6502,
+      "neg_new": 0,
+      "sha256": "dace51c8f23a6ea893bfb0a3fcb5a4e8d465c4fb25a1dd5128a416f44c1ce1e9"
+    },
+    "295_吴忠.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57458,
+      "cum_nn": 1037,
+      "new_nn": 1032,
+      "air_nn": 6509,
+      "neg_new": 1,
+      "sha256": "2fffe09ae6f017aaa5d8948241ee0a1208e919ed787c29933c3fc354437f7f8e"
+    },
+    "296_固原.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57465,
+      "cum_nn": 1039,
+      "new_nn": 1037,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "9272d8945e55118e9f7dd7e17a26435a37ab9623d97b0b8552425343c321fd90"
+    },
+    "297_石嘴山.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "03a8a7b11f6a0d4a41a5d7834927d1db339de01323c13a80d7e99a2badd340dd"
+    },
+    "298_银川.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57397,
+      "cum_nn": 1013,
+      "new_nn": 1002,
+      "air_nn": 6502,
+      "neg_new": 1,
+      "sha256": "3c903f49de1345cbbed79cfcc63398f2908c6e5a0518f28bbe4f70ea1db4f5a7"
+    },
+    "299_乌鲁木齐.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "4fe850dfcac7e7b2658050e9d2c1c7506909bf725c36cefd33d39a1e27b15f8f"
+    },
+    "300_吐鲁番.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57464,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6495,
+      "neg_new": 0,
+      "sha256": "57182262455427301024136e1434b5345b3e8b26054bc6a33b160df4b7fa7579"
+    },
+    "301_哈密.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57476,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6507,
+      "neg_new": 0,
+      "sha256": "981ad84758f0de561b8520c61a48642c5f4bc434eced58e0ee605893eb1cd90a"
+    },
+    "302_石河子.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57478,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6509,
+      "neg_new": 0,
+      "sha256": "236c5a196923c3f18d55bab972d1f7dcb5987826f10bbe63e80a5b8b7d808cef"
+    },
+    "303_阿克苏.xlsx": {
+      "rows": 1094,
+      "columns": 53,
+      "nonnull": 57477,
+      "cum_nn": 1045,
+      "new_nn": 1044,
+      "air_nn": 6508,
+      "neg_new": 0,
+      "sha256": "ed67bc643f136a739aa33474ce83e6857b9fdefe93f25fde31f577f2d83fbb26"
+    }
+  }
+}

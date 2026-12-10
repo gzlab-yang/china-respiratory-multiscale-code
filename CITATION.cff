@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Citation metadata is a placeholder; the author should complete it."
+title: "Code for the 303-city daily dataset for respiratory infectious disease modeling (2020-2022)"
+type: software
+version: 1.0.0
+date-released: 2026-12-10
+authors:
+  - family-names: "TBD"
+    given-names: "TBD"
+repository-code: "TBD"
+license: "TBD"
