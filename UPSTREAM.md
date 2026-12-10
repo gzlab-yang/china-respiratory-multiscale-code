@@ -21,9 +21,9 @@ Consequences:
 
 - Product-level reproduction is available (snapshots -> 303 XLSX).
 - Full-chain reproduction from DXY raw data is **not** available.
-- The 169,571 carry-forward-like rows, 60 negative daily-new values, and the
-  case-series start at 2020-02-03 cannot be independently regenerated from the
-  code here. See the data repository's `KNOWN_LIMITATIONS.md`.
+- The manual curation and its per-row decisions cannot be independently
+  regenerated from the code here. See the data repository's `DATA_DICTIONARY.md`
+  for the documented fields.
 
 ## 3. Baidu migration
 
@@ -36,8 +36,7 @@ are not in this repository. The platform's 2020 history windows leave
 
 The 27 weather columns in `model_snapshot.csv.gz` are already extracted at city
 points. The repository does not include the 2020-2022 CDS batch download, the
-NetCDF parser, or the city-centroid computation. The paper says 0.25°, but the
-code/AgERA5 grid is 0.1° (1801 x 3600).
+NetCDF parser, or the city-centroid computation.
 
 ## 5. Population, GDP and Guangdong monthly table
 
@@ -73,9 +72,7 @@ Redistribution of these raw files may be restricted; see the data repository's
 1. A scripted DXY export from the raw repository (the third-party code can be
    archived, but it is not the cleaning step).
 2. A written manual-cleaning protocol plus a per-row change log (or code that
-   reproduces the Excel rules), including the 169,571 fill decisions, the 60
-   negative values, the 2,210 snapshot-only positive values and the 51 cumulative
-   differences.
+   reproduces the Excel rules), including the fill decisions and revisions.
 3. Baidu/CDS historical extraction and the city-centroid table.
 4. Population/GDP/Guangdong extraction code and source links.
 5. Figure and table code.

@@ -96,8 +96,8 @@ UPSTREAM.md         data acquisition / curation steps outside this repository
 
 The pipeline starts from archived input snapshots. Raw data acquisition, the
 manual curation of the case series, and figure generation are outside this
-repository; see `UPSTREAM.md` for the boundary. Data coverage and verification
-caveats are documented in the data repository's `KNOWN_LIMITATIONS.md`.
+repository; see `UPSTREAM.md` for the boundary. Column definitions and coverage
+are documented in the data repository's `DATA_DICTIONARY.md`.
 
 ## Data and citation
 

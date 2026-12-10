@@ -27,7 +27,7 @@ python run_all.py
 `run_all.py` 会自动识别 `../china-respiratory-multiscale-dataset` 或
 `../dataset-repo` 下的数据仓库。
 
-默认使用 `inputs/air_daily.csv.gz`，跳过 `01`—`02`。如果要从小时候原始
+默认使用 `inputs/air_daily.csv.gz`，跳过 `01`—`02`。如果要从小时原始
 压缩包重建日尺度空气表，把三个年度 zip 放到 `inputs/air_zips/`，运行：
 
 ```bash
@@ -92,8 +92,8 @@ UPSTREAM.md         不在本仓库内的数据获取/整理步骤
 ## 范围
 
 流水线从归档的输入快照开始。原始数据获取、病例序列的人工整理和图件生成不在
-本仓库内，具体边界见 `UPSTREAM.md`；数据覆盖和核验情况见数据仓库的
-`KNOWN_LIMITATIONS.md`。
+本仓库内，具体边界见 `UPSTREAM.md`；字段定义与覆盖见数据仓库的
+`DATA_DICTIONARY.md`。
 
 ## 数据与引用
 
