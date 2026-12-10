@@ -13,11 +13,11 @@ archived snapshots -> 01-08 -> 303 XLSX
 The companion dataset repository is here:
 
 ```text
-../dataset-repo/
+../china-respiratory-multiscale-dataset/
 ```
 
 Clone both repositories as siblings so `config.json` can find
-`../dataset-repo/data/303_city_daily`.
+`../china-respiratory-multiscale-dataset/data/303_city_daily`（或同级目录名 `dataset-repo`；`run_all.py` 会自动识别这两个名字）。
 
 ## What this repository does
 
@@ -46,7 +46,8 @@ Clone both repositories as siblings so `config.json` can find
 
 ```bash
 # 1) clone the data repository next to this one
-git clone <dataset-repo-url> dataset-repo
+git clone <dataset-repo-url>
+# default directory: china-respiratory-multiscale-dataset
 
 # 2) install and run
 python -m pip install -r requirements.txt
@@ -114,7 +115,7 @@ expected/           manifest.json (303 files, rows/columns/missing counts/hashes
 validation/         paper-table, figure-date, Guangdong-month and manifest checks
 tests/              input and manifest tests
 run_all.py          one-command product-level reproduction
-config.json         local paths (data repo must be ../dataset-repo)
+config.json         local paths; run_all.py auto-detects the sibling data repo
 config.example.json template
 UPSTREAM.md         what is not reproducible and how to obtain raw data
 ```

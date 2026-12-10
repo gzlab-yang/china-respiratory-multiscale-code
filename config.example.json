@@ -2,5 +2,5 @@
   "input_dir": "inputs",
   "work_dir": "output",
   "air_zip_dir": "inputs/air_zips",
-  "reference_dir": "../dataset-repo/data/303_city_daily"
+  "reference_dir": "../china-respiratory-multiscale-dataset/data/303_city_daily"
 }

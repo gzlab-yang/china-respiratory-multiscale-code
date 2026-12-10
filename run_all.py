@@ -25,7 +25,19 @@ CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 INPUT = (ROOT / CONFIG["input_dir"]).resolve()
 WORK = (ROOT / CONFIG["work_dir"]).resolve()
 AIR_ZIP_DIR = (ROOT / CONFIG["air_zip_dir"]).resolve()
-REF = (ROOT / CONFIG["reference_dir"]).resolve()
+def resolve_ref() -> Path:
+    candidates = [
+        ROOT / CONFIG["reference_dir"],
+        ROOT.parent / "china-respiratory-multiscale-dataset" / "data" / "303_city_daily",
+        ROOT.parent / "dataset-repo" / "data" / "303_city_daily",
+    ]
+    for p in candidates:
+        if p.exists():
+            return p.resolve()
+    return candidates[0].resolve()
+
+
+REF = resolve_ref()
 WORK.mkdir(parents=True, exist_ok=True)
 (WORK / "validation").mkdir(parents=True, exist_ok=True)
 
