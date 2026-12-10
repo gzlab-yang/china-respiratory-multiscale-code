@@ -11,7 +11,7 @@ This repository starts from five archived input files. The following steps are
 
 ## 2. `DXYArea` -> `cases_snapshot.csv.gz` (manual Excel)
 
-The author cleaned the case records manually in Excel. The rules are described
+The case records were curated manually in Excel. The rules are described
 in the paper (city-name normalization, municipality aggregation, special
 entries, official-notice checks, cumulative revisions, daily-new differencing),
 but there is **no code** for this step and no per-row change log in this
