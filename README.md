@@ -46,7 +46,7 @@ Clone both repositories as siblings so `config.json` can find
 
 ```bash
 # 1) clone the data repository next to this one
-git clone <dataset-repo-url>
+git clone https://github.com/gzlab-yang/china-respiratory-multiscale-dataset.git
 # default directory: china-respiratory-multiscale-dataset
 
 # 2) install and run
@@ -131,7 +131,7 @@ UPSTREAM.md         what is not reproducible and how to obtain raw data
 
 ## Data and license
 
-Dataset repository: `<dataset-repo-url>` (to be filled in).
+Dataset repository: https://github.com/gzlab-yang/china-respiratory-multiscale-dataset
 
 The code license is **pending author confirmation**; see `LICENSE-TBD.md`.
 Suggested: MIT/BSD-3/Apache-2.0. The code license does not override the terms of
