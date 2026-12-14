@@ -24,6 +24,11 @@ Consequences:
 - The manual curation and its per-row decisions cannot be independently
   regenerated from the code here. See the data repository's `DATA_DICTIONARY.md`
   for the documented fields.
+- The current `cases_snapshot.csv.gz` has 8 columns: the original 7 plus a
+  three-region `所属地域` (东部/中部/西部; 100/103/100). `03` carries the
+  column through `cases_clean`, but `06` selects only the four case fields; the
+  published 303 table's region column still comes from `model_snapshot.csv.gz`.
+  The added column does not change the 303 product.
 
 ## 3. Baidu migration
 

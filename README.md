@@ -41,7 +41,7 @@ python run_all.py --with-air-raw
 
 | File | Role |
 | --- | --- |
-| `cases_snapshot.csv.gz` | curated case records |
+| `cases_snapshot.csv.gz` | curated case records; 8 columns, including a three-region `所属地域` |
 | `model_snapshot.csv.gz` | migration, 27 weather variables, coordinates, region |
 | `population_snapshot.csv` | 2020 population baseline |
 | `city_registry.csv` | 303-unit registry |
